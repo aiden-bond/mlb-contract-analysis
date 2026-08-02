@@ -1,11 +1,11 @@
-# MLB Contract Surplus Value Analysis
+# ⚾ MLB Contract Surplus Value Analysis
 
 An end-to-end data science project evaluating MLB player contract efficiency by measuring on-field performance value against salary structures.
 
-## Project Overview
+## 📌 Project Overview
 Evaluating players based solely on WAR ignores contract context. This project calculates **Surplus Value** to identify high-yield bargains, overvalued contracts, and multi-year valuation curves:
 
-Surplus Value = WAR * Cost per WAR - Annual Salary
+$$\text{Surplus Value} = (\text{WAR} \times \text{Cost per WAR}) - \text{Annual Salary}$$
 
 ## 🛠️ Tech Stack & Tools
 - **Language:** Python 3.10+
