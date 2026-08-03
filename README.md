@@ -9,7 +9,7 @@ $$\text{Surplus Value} = (\text{WAR} \times \text{Cost per WAR}) - \text{Annual 
 
 ## Tech Stack & Tools
 - **Language:** Python 3.10+
-- **Data Collection:** `pybaseball` (FanGraphs & Baseball-Reference)
+- **Data Collection:** `pybaseball` (Baseball-Reference)
 - **Data Manipulation:** `pandas`, `numpy`
 - **Machine Learning:** `scikit-learn`
 - **Environment:** VS Code, Virtual Environments (`.venv`)
