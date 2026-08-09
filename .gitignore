@@ -1,0 +1,17 @@
+# Virtual Environment
+.venv/
+venv/
+ENV/
+
+# Python Cache & Build Files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment & Settings
+.env
+.vscode/
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
